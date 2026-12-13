@@ -20,4 +20,4 @@ def score(rows=150000, seed=7):
     model.fit(np.column_stack([visits, spend]), returned)
     return model.score(np.column_stack([visits, spend]), returned)
 
-# touch 1
+# touch 2
