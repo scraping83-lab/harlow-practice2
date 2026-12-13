@@ -19,3 +19,5 @@ def score(rows=150000, seed=7):
     model = RandomForestClassifier(n_estimators=300, random_state=seed, n_jobs=1)
     model.fit(np.column_stack([visits, spend]), returned)
     return model.score(np.column_stack([visits, spend]), returned)
+
+# touch 1
